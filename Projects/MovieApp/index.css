@@ -46,6 +46,20 @@ body{
 .btn-login{
     background-color: greenyellow;
 }
+.user-name{
+    color: white;
+    font-weight: bold;
+
+}
+.btn-logout{
+    color: white;
+    background-color: red;
+
+}
+.btn-remove{
+     color: white;
+    background-color: red; 
+}
 
 .search-bar{
     flex: 1;
